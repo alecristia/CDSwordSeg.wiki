@@ -1,5 +1,6 @@
 # Oberon pushes
-From oberon's scratch, can't I define my user & pass once and for all?
+From oberon's scratch, can't I define my user & pass once and for all? Yes, you need to set up the ssh commit rather than 
+https://help.github.com/articles/changing-a-remote-s-url/
 
 
 # Troubleshooting
