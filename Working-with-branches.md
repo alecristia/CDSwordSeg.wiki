@@ -7,8 +7,7 @@ Now you can make your changes. Most of the time you want to modify files in the 
 
 Once your changes are made, commit them.
 
-    $ git add app/
-    $ git commit -m "A short message explaining your changes"
+     $ git commit -m "A short message explaining your changes"
 
 Rebase to make sure you will keep changes made by other developers on your branch and `master`.
 
